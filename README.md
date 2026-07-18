@@ -7,7 +7,7 @@ The central challenge is correctly interpreting aircraft state and managing tran
 
 While modern helicopter simulations are capable of reproducing this logic, commercially available force-feedback joysticks still struggle with it. Here’s how I fixed that gap.
 
-THE APPROACH
+## THE APPROACH
 A hardware-neutral software layer reads simulator telemetry and aircraft-specific control states, maintains a virtual control reference, and translates aircraft behavior into force-feedback commands without bypassing the device’s own safety limits.
 
 The system is designed to support:
@@ -24,14 +24,14 @@ Safe behavior during telemetry loss or simulator disconnect
 
 That makes this project substantially more complex than a conventional force-feedback effect or aircraft profile.
 
-CURRENT STATUS
+## CURRENT STATUS
 A working C# prototype build has been developed around Microsoft Flight Simulator, SimConnect telemetry, and rotorcraft control-state logic.
 
 The initial focus is high-fidelity helicopter add-ons whose force-trim and automation behavior cannot be represented by a generic spring model or autopilot following functions available in commercial force-feedback joystick software.
 
 It’s designed to separate aircraft interpretation from hardware output, allowing the same aircraft logic to support multiple force-feedback devices.
 
-WHY IT MATTERS NOW
+## WHY IT MATTERS NOW
 A new generation of increasingly affordable force-feedback bases is reaching flight-simulation users.
 
 As mechanical performance, torque output, and positional accuracy begin to converge, meaningful differentiation depends on software.
@@ -59,7 +59,7 @@ SDK, API, or device-interface documentation
 
 A named firmware or software contact
 
-Pilot deliverables:
+## Pilot deliverables:
 
 A private, compiled integration prototype
 
@@ -69,7 +69,7 @@ A technical demonstration and concise test report
 
 Integration feedback and defined next-step options
 
-Validation criteria:
+## Validation criteria:
 
 Stable trim-release transitions without force discontinuities
 
